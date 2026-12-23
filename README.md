@@ -1,3 +1,3 @@
-## hey, i'm sima 👋
+## hey, i'm sima.
 
-sometimes “i could probably make that” turns into a whole thing.
+this is where i put whatever i'm working on.
