@@ -1,9 +1,5 @@
-# Mr. Sima
+# Hey, I’m Sima.
 
-I build native Windows ports of console games. My favorite part is figuring out how to make a game feel right on new hardware while keeping the details that made the original memorable.
+Most of my projects start with a question like “How does that work?” or “Could I make that a little easier to use?”
 
-## What I work on
-
-- **Recompilation** — Bringing original Xbox code to Windows.
-- **Graphics** — Adapting cameras, framing, and menus for widescreen displays.
-- **Game feel** — Testing frame pacing and tuning controls for gamepads, keyboards, and mice.
+I might end up tinkering with a game, building a tool, or trying something completely new. This is where I share what comes out of those experiments.
